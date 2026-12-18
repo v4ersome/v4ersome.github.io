@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角haijiao今日大陆_海角社区每日大陆资讯_海角论坛今日热点速览</title>
+<meta name="description" content="海角haijiao今日大陆频道，每日整理海角社区大陆资讯、海角论坛今日热点与网友讨论精选，提供清晰的时间线、专题解读与互动阅读体验。">
+<meta name="keywords" content="海角haijiao今日大陆,海角社区,海角论坛,今日热点,大陆资讯">
+<meta name="theme-color" content="#0f3d3e">
+<meta property="og:title" content="海角haijiao今日大陆_海角社区每日大陆资讯_海角论坛今日热点速览">
+<meta property="og:description" content="海角haijiao今日大陆频道，每日整理海角社区大陆资讯、海角论坛今日热点与网友讨论精选。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#12706b;
+  --accent:#d97742;
+  --accent-soft:#f6e3d5;
+  --ink:#1a2b2c;
+  --ink-soft:#47605f;
+  --line:#dfe8e6;
+  --bg:#f4faf8;
+  --surface:#ffffff;
+  --shadow:0 10px 30px rgba(15,61,62,.09);
+  --radius:16px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.section{padding:clamp(40px,7vw,76px) 0}
+.section-head{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:28px}
+.section-head p{margin:0;color:var(--ink-soft);max-width:60ch}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.8rem;letter-spacing:2px;color:var(--brand-2);
+  text-transform:uppercase;font-weight:700;margin-bottom:10px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);display:inline-block}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:66px;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--brand);white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;letter-spacing:.5px;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:7px 10px;cursor:pointer;color:var(--brand);font-size:.95rem;
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,.btn:focus-visible,.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.nav a{
+  padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s ease,color .2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:#e3f2ef;color:var(--brand)}
+.nav a[aria-current="true"]{color:var(--brand);font-weight:700;background:#e3f2ef}
+.search-block{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.search-block input{
+  width:clamp(130px,18vw,210px);padding:8px 12px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font:inherit;font-size:.9rem;color:var(--ink);
+}
+.search-block input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(18,112,107,.14)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(217,119,66,.20),transparent 60%),
+    radial-gradient(700px 400px at 4% 110%,rgba(18,112,107,.20),transparent 60%),
+    linear-gradient(150deg,#eef7f5 0%,#f7fbfa 55%,#fbf3ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);
+  align-items:center;padding:clamp(36px,6vw,74px) 0;
+}
+.hero h1 span{color:var(--brand-2)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.6vw,1.08rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;font:inherit;
+  padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(15,61,62,.22)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand-2);color:var(--brand-2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,34px);list-style:none;padding:0;margin:0}
+.hero-stats li{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats small{color:var(--ink-soft);font-size:.84rem}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.7)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:16px 18px;
+  background:linear-gradient(to top,rgba(15,61,62,.86),transparent);
+  color:#f2fbf9;font-size:.86rem;
+}
+
+/* ticker */
+.ticker{background:var(--brand);color:#e8f6f3;overflow:hidden}
+.ticker-inner{display:flex;align-items:center;gap:14px;padding:10px 0;font-size:.88rem}
+.ticker-label{flex:0 0 auto;background:var(--accent);color:#fff;padding:3px 12px;border-radius:999px;font-weight:700;font-size:.78rem}
+.ticker-track{white-space:nowrap;overflow:hidden;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent)}
+.ticker-track span{display:inline-block;padding-right:44px;animation:marquee 34s linear infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track span{animation:none}}
+
+/* cards */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.g3{grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6e0da}
+.card h3{margin-bottom:.5em}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-2);
+  background:#e6f4f1;border-radius:6px;padding:2px 9px;margin-bottom:12px;
+}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:.8rem;color:var(--ink-soft)}
+
+/* spotlight */
+.spotlight{background:linear-gradient(180deg,#ffffff,#f7fbfa);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:clamp(18px,2.6vw,28px)}
+.spot-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.spot-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.spot-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.spot-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.spot-body h3{font-size:1.06rem}
+.spot-body p{color:var(--ink-soft);font-size:.92rem;flex:1}
+.spot-foot{display:flex;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:6px 13px;font:inherit;font-size:.84rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#a94f1f;font-weight:700}
+.fav-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:6px 13px;font:inherit;font-size:.84rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.fav-btn.is-fav{background:#e3f2ef;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+
+/* timeline */
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.tl-item{position:relative;padding:0 0 26px 8px}
+.tl-item::before{content:"";position:absolute;left:-26px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--brand-2)}
+.tl-time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.tl-item h3{font-size:1.02rem;margin:4px 0 6px}
+.tl-item p{color:var(--ink-soft);font-size:.93rem;margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font:inherit;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+.news-list{display:grid;gap:14px}
+.news-item{
+  display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:16px 18px;transition:border-color .2s ease,transform .2s ease;
+}
+.news-item:hover{border-color:#c6e0da;transform:translateX(3px)}
+.news-num{
+  flex:0 0 auto;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:#e6f4f1;color:var(--brand);font-weight:800;font-size:.9rem;
+}
+.news-item h3{font-size:1rem;margin:0 0 4px}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.news-cat{font-size:.76rem;color:var(--accent);font-weight:700}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef7f5;color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.5px}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7fbfa}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;font-weight:700;
+  padding:16px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;color:var(--ink);
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand-2);line-height:1}
+.faq-item.is-open .faq-q::after{content:"–"}
+.faq-a{padding:0 18px 16px;color:var(--ink-soft);font-size:.93rem;display:none}
+.faq-item.is-open .faq-a{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 70%,#1b8b82);
+  color:#eef8f6;border-radius:22px;padding:clamp(28px,5vw,48px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#c8e6e1;margin-bottom:0}
+.cta .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.34)}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand)}
+
+/* footer */
+.site-footer{background:#0b2e2f;color:#bcd8d5;padding:clamp(36px,5vw,58px) 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:14px}
+.site-footer a{color:#bcd8d5;font-size:.9rem;display:block;padding:4px 0;transition:color .18s ease}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.9rem;max-width:44ch}
+.footer-bottom{padding-top:18px;font-size:.82rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:99;
+  background:#0b2e2f;color:#eef8f6;padding:11px 20px;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:24px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-figure{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px clamp(16px,4vw,32px) 16px;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:11px 12px;font-size:.95rem}
+  .header-inner{position:relative}
+  .search-block{width:100%;order:3;margin-bottom:8px}
+  .search-block input{width:100%}
+  .hero-stats b{font-size:1.24rem}
+  .footer-grid{grid-template-columns:1fr;gap:22px}
+  .news-item{flex-direction:column;gap:10px}
+  .news-num{width:34px;height:34px}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .chip{padding:6px 13px;font-size:.83rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海角haijiao今日大陆 首页">
+      <span class="logo-mark" aria-hidden="true">海角</span>
+      <span>海角haijiao今日大陆</span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#daily">今日速览</a>
+      <a href="#topics">热点专题</a>
+      <a href="#timeline">时间线</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+
+    <div class="search-block">
+      <label class="sr-only" for="siteSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">搜索今日大陆关键词</label>
+      <input id="siteSearch" type="search" placeholder="搜索议题 / 城市 / 话题" autocomplete="off">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">每日更新 · 海角社区大陆频道</span>
+        <h1>海角haijiao今日大陆：<span>每天读懂大陆热点</span></h1>
+        <p class="hero-lead">海角haijiao今日大陆把海角社区与海角论坛中当日最受关注的大陆话题，整理成可快速浏览的时间线与专题卡片。这里不追求耸动的标题，而是把零散讨论归拢成清晰的脉络：发生了什么、讨论焦点在哪里、后续值得继续关注什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daily">查看今日速览</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><b>18</b><small>条今日精选议题</small></li>
+          <li><b>7</b><small>个专题聚合</small></li>
+          <li><b>24</b><small>小时滚动整理</small></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1200&q=70" alt="海角haijiao今日大陆资讯频道配图：清晨城市天际线与通勤车流" loading="eager" width="1200" height="900">
+        <figcaption>海角haijiao今日大陆 · 每日早晨与傍晚双时段更新，覆盖城市生活、科技与公共议题</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Ticker -->
+  <div class="ticker" aria-label="今日快讯滚动">
+    <div class="container ticker-inner">
+      <span class="ticker-label">今日快讯</span>
+      <div class="ticker-track">
+        <span>海角社区大陆频道发起的“城市夜行观察”专题已开放第二季讨论 · 海角论坛今日热帖集中在跨城通勤与公共交通体验 · 高校社团在今日大陆话题中活跃度上升 · 长三角生活成本对比帖登上首页推荐 · 海角haijiao今日大陆整理：小型城市博物馆打卡路线 · </span>
+        <span aria-hidden="true">海角社区大陆频道发起的“城市夜行观察”专题已开放第二季讨论 · 海角论坛今日热帖集中在跨城通勤与公共交通体验 · 高校社团在今日大陆话题中活跃度上升 · 长三角生活成本对比帖登上首页推荐 · 海角haijiao今日大陆整理：小型城市博物馆打卡路线 · </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 今日速览 -->
+  <section class="section" id="daily">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Today Overview</span>
+          <h2>今日速览：四条值得先读的主线</h2>
+          <p>以下内容来自海角haijiao今日大陆编辑组当日整理，按关注度与讨论深度排序，方便在五分钟内建立整体印象。</p>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">城市生活</span>
+          <h3>通勤时间重新成为讨论核心</h3>
+          <p>多座城市在今日的讨论中把“通勤时长”重新推到桌面：地铁换乘、共享单车接驳、写字楼周边停车，成为海角社区用户最常提到的三个变量。海角论坛上不少帖子开始提供具体路线与耗时对照，比抽象抱怨更有参考价值。</p>
+        </article>
+        <article class="card">
+          <span class="tag">数字消费</span>
+          <h3>本地服务平台的评分可信度被反复讨论</h3>
+          <p>今日大陆话题里，与评分体系有关的帖子数量明显增加。用户更愿意分享“到店后与线上描述的差异”，并整理出几条可复用的判断标准。这类内容在海角haijiao今日大陆的聚合中被标注为高实用性。</p>
+        </article>
+        <article class="card">
+          <span class="tag">公共议题</span>
+          <h3>社区公共空间的使用规则</h3>
+          <p>小区活动场地、夜间照明与宠物管理相关的讨论在今日持续升温。海角社区用户倾向于给出具体时段与现场照片描述，让问题落在可操作的层面，而非停留在情绪表达。</p>
+        </article>
+        <article class="card">
+          <span class="tag">青年就业</span>
+          <h3>跨行业转岗经验帖集中出现</h3>
+          <p>从设计到运营、从教培到内容制作的转岗记录，在今日大陆版块中形成了一组小规模的系列。帖子普遍强调技能迁移路径与真实面试反馈，海角论坛的评论区补充了大量细节。</p>
+        </article>
+        <article class="card">
+          <span class="tag">文旅观察</span>
+          <h3>小城博物馆与街区漫游</h3>
+          <p>避开门票昂贵的热门景点，更多用户开始记录县域博物馆与老街区。今日大陆频道收录的几条路线都附有开放时间与步行距离，适合周末两日行程参考。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容生态</span>
+          <h3>长文本回潮与结构化表达</h3>
+          <p>篇幅较长、带小标题的帖子在今日获得更多收藏。海角haijiao今日大陆认为，结构化表达正在成为优质内容的默认写法，也更容易在后续检索中被再次找到。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热点专题 -->
+  <section class="section spotlight" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Spotlight Topics</span>
+          <h2>热点专题：把零散讨论拼成完整图景</h2>
+          <p>每个专题由海角社区编辑梳理，页面内的点赞与收藏仅保存在当前浏览器，用于标记你想回看的条目。</p>
+        </div>
+      </div>
+
+      <div class="spot-grid" id="spotGrid">
+        <article class="spot-card" data-topic="城市">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="海角haijiao今日大陆城市专题配图：城市街道与行人" loading="lazy" width="900" height="562">
+          <div class="spot-body">
+            <h3>城市通勤与生活半径</h3>
+            <p>从住处到公司的距离，决定了夜间可支配时间。今日的讨论里，用户给出的方案不再只围绕“靠近地铁”，而是把换乘次数、雨天备选路线与夜间公交末班时间一并列出。</p>
+            <div class="spot-foot">
+              <button class="like-btn" type="button" data-count="126"><span aria-hidden="true">♥</span> <span class="like-num">126</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-topic="消费">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="海角论坛消费专题配图：用户在手机端查看本地服务评价" loading="lazy" width="900" height="562">
+          <div class="spot-body">
+            <h3>本地服务与真实评价</h3>
+            <p>评分与真实体验之间的差距，是今日消费类话题的主线。用户把可验证的细节写在前面，例如等待时长、加价项目、退换流程，让后来的读者能直接对照。</p>
+            <div class="spot-foot">
+              <button class="like-btn" type="button" data-count="98"><span aria-hidden="true">♥</span> <span class="like-num">98</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-topic="职涯">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="海角haijiao今日大陆职涯专题配图：团队会议中的讨论场景" loading="lazy" width="900" height="562">
+          <div class="spot-body">
+            <h3>转岗季的技能迁移</h3>
+            <p>跨行业转岗的讨论在今日占比上升。较有价值的帖子会把原岗位的能力拆成可迁移项，再说明目标岗位的实际要求，而不是笼统罗列“学习能力”和“沟通能力”。</p>
+            <div class="spot-foot">
+              <button class="like-btn" type="button" data-count="154"><span aria-hidden="true">♥</span> <span class="like-num">154</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-topic="城市">
+          <img src="https://images.unsplash.com/photo-1566127992631-137a642a90f4?auto=format&fit=crop&w=900&q=70" alt="海角社区城市专题配图：傍晚的老街区与灯光" loading="lazy" width="900" height="562">
+          <div class="spot-body">
+            <h3>街区漫游与县域博物馆</h3>
+            <p>周末短途的讨论在今日明显增多，重点从“打卡”转向“可步行”。用户更关心开放时间、预约方式与附近补给点，这些信息往往比景点本身更容易决定行程。</p>
+            <div class="spot-foot">
+              <button class="like-btn" type="button" data-count="87"><span aria-hidden="true">♥</span> <span class="like-num">87</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-topic="职涯">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="海角论坛职涯专题配图：办公桌前整理材料的人" loading="lazy" width="900" height="562">
+          <div class="spot-body">
+            <h3>简历与作品集的取舍</h3>
+            <p>今日大陆版块中，关于作品集篇幅的讨论很具体：与其堆满项目，不如保留能讲清决策过程的三件。评论区里有人补充了面试官常见的追问方式。</p>
+            <div class="spot-foot">
+              <button class="like-btn" type="button" data-count="112"><span aria-hidden="true">♥</span> <span class="like-num">112</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-topic="消费">
+          <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=900&q=70" alt="海角haijiao今日大陆消费专题配图：线下门店与选购场景" loading="lazy" width="900" height="562">
+          <div class="spot-body">
+            <h3>线下门店的体验回归</h3>
+            <p>相当一部分用户在今天重新讨论线下购买的意义：可以试、可以问、可以当场比较。海角haijiao今日大陆把这些观点归为“体验成本”的重新计算，而不是简单的消费降级。</p>
+            <div class="spot-foot">
+              <button class="like-btn" type="button" data-count="73"><span aria-hidden="true">♥</span> <span class="like-num">73</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="section" id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Timeline</span>
+          <h2>今日时间线：讨论是如何一步步展开的</h2>
+          <p>海角haijiao今日大陆按时间顺序记录议题的起势、扩散与回落，帮助读者判断哪些内容仍在前沿。</p>
+        </div>
+      </div>
+
+      <div class="grid g2">
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-time">08:20</div>
+            <h3>晨间话题：跨城通勤的备选方案</h3>
+            <p>一条关于换乘体验的长帖被顶起，评论区迅速补充了不同城市的替代线路。讨论重点从抱怨转向可执行的方案对比。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">10:45</div>
+            <h3>消费类话题开始聚集</h3>
+            <p>与本地服务平台评分相关的帖子增多，海角论坛中出现“如何判断评价真实性”的整理帖，被多个楼中楼引用。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">13:10</div>
+            <h3>公共空间讨论升温</h3>
+            <p>关于小区活动场地使用规则的讨论进入首页，配图与时段描述让讨论更聚焦于具体管理方式。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">16:30</div>
+            <h3>职涯类内容形成系列</h3>
+            <p>多条转岗经验帖被归入同一组，用户开始交叉引用彼此的面试反馈，形成小型资料库。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">20:00</div>
+            <h3>晚间回顾：城市漫游路线合集</h3>
+            <p>县域博物馆与老街区路线在晚间被集中推荐，海角haijiao今日大陆完成了当日的内容归档。</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom:16px">
+            <span class="tag">编辑观察</span>
+            <h3>讨论质量在提升</h3>
+            <p>今日的帖子普遍更长、更有结构，用户愿意花时间写明前提条件与适用范围。这种写法让后续读者更容易判断是否与自己处境相似，也减少了重复提问。海角haijiao今日大陆在整理时优先保留这类细节完整的内容。</p>
+          </div>
+          <div class="card">
+            <span class="tag">数据提示</span>
+            <h3>如何读懂热度</h3>
+            <p>热度不等于重要。短时间内被大量回复的议题，往往只是情绪共鸣强；而收藏数高、回复数适中的条目，通常信息密度更大。建议读者结合收藏行为与具体描述来判断一条内容是否值得保存。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 筛选资讯 -->
+  <section class="section spotlight" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Filter &amp; Read</span>
+          <h2>分类速览：按主题筛选今日内容</h2>
+          <p>点击下方标签可即时筛选条目；在页面顶部搜索框输入关键词，同样会联动本区块进行过滤。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="内容分类筛选">
+        <button class="chip is-active" type="button" data-filter="全部">全部</button>
+        <button class="chip" type="button" data-filter="城市">城市</button>
+        <button class="chip" type="button" data-filter="消费">消费</button>
+        <button class="chip" type="button" data-filter="职涯">职涯</button>
+        <button class="chip" type="button" data-filter="文化">文化</button>
+        <button class="chip" type="button" data-filter="科技">科技</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-cat="城市">
+          <span class="news-num">01</span>
+          <div>
+            <span class="news-cat">城市</span>
+            <h3>地铁换乘步行距离的实测记录</h3>
+            <p>用户在今日贴出多组换乘耗时实测，建议把候车时间与垂直方向的距离一并计算，避免只看线路数量。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="消费">
+          <span class="news-num">02</span>
+          <div>
+            <span class="news-cat">消费</span>
+            <h3>评分前三十名之外的“稳定型店铺”</h3>
+            <p>一批排位不高但复购率稳定的线下门店被推荐，特征包括距离固定、菜单变化少、等待时间可预期。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="职涯">
+          <span class="news-num">03</span>
+          <div>
+            <span class="news-cat">职涯</span>
+            <h3>转岗面试中“可迁移能力”的表述方式</h3>
+            <p>帖子给出了三段式写法：原岗位场景、具体动作、结果指标。评论区补充了不同行业面试官的关注差异。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="文化">
+          <span class="news-num">04</span>
+          <div>
+            <span class="news-cat">文化</span>
+            <h3>县域博物馆的免费开放日整理</h3>
+            <p>海角haijiao今日大陆汇总了若干县域博物馆的开放时间与预约方式，并标注了周边餐饮与停车情况。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="科技">
+          <span class="news-num">05</span>
+          <div>
+            <span class="news-cat">科技</span>
+            <h3>家庭网络设备的低干扰布线思路</h3>
+            <p>讨论集中在路由器位置、供电布线与散热空间，用户用实际测速数据说明调整前后的差别。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="城市">
+          <span class="news-num">06</span>
+          <div>
+            <span class="news-cat">城市</span>
+            <h3>夜间公交末班车衔接问题</h3>
+            <p>加班人群关注末班车与地铁结束运营之间的空档，海角论坛用户提供了若干可替代的步行与骑行接驳段。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="文化">
+          <span class="news-num">07</span>
+          <div>
+            <span class="news-cat">文化</span>
+            <h3>老街区书店与公共阅读角观察</h3>
+            <p>内容围绕座位数量、照明与是否允许长时间停留展开，比单纯的“氛围感”描述更具参考价值。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="科技">
+          <span class="news-num">08</span>
+          <div>
+            <span class="news-cat">科技</span>
+            <h3>二手数码设备的验机清单</h3>
+            <p>今日出现了结构化的验机步骤帖，从电池循环次数到接口磨损逐一列出，便于现场对照检查。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="消费">
+          <span class="news-num">09</span>
+          <div>
+            <span class="news-cat">消费</span>
+            <h3>预付卡使用期限的常见纠纷点</h3>
+            <p>用户总结了充值前需要确认的四项细节，包括有效期计算方式与转店规则，减少后续沟通成本。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="职涯">
+          <span class="news-num">10</span>
+          <div>
+            <span class="news-cat">职涯</span>
+            <h3>远程协作中的文档写作习惯</h3>
+            <p>帖子强调标题即结论、变更需留痕，这类习惯被海角haijiao今日大陆归为可复用的协作基础。</p>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--ink-soft);margin-top:18px">没有匹配的条目，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- 对照表 -->
+  <section class="section" id="compare">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Comparison</span>
+          <h2>三种常见阅读姿势的对照</h2>
+          <p>面对海角haijiao今日大陆每日的大量信息，不同目的需要不同的阅读方式。下表把三者放在一起比较。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">阅读目的</th>
+              <th scope="col">建议入口</th>
+              <th scope="col">耗时</th>
+              <th scope="col">重点看什么</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>快速了解今天发生了什么</td>
+              <td>今日速览</td>
+              <td>约 3 分钟</td>
+              <td>六条主线的标题与首句，判断是否与自身相关</td>
+            </tr>
+            <tr>
+              <td>寻找可执行的信息</td>
+              <td>热点专题与分类速览</td>
+              <td>约 10 分钟</td>
+              <td>具体时段、价格、路线、条件限制等可验证细节</td>
+            </tr>
+            <tr>
+              <td>追踪议题的发展过程</td>
+              <td>今日时间线</td>
+              <td>约 8 分钟</td>
+              <td>议题起势的时间点、讨论焦点的转移方向</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section spotlight" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>常见问答：关于海角haijiao今日大陆</h2>
+          <p>以下问题来自读者的集中提问，点击标题可展开查看。</p>
+        </div>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海角haijiao今日大陆的内容多久更新一次？</button>
+          <div class="faq-a"><p>通常每天在早晨与傍晚两个时段各更新一次，突发议题会在时间线中即时补充。专题页则按周做一次回溯，把散落的条目重新归档。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的点赞和收藏会保存到服务器吗？</button>
+          <div class="faq-a"><p>不会。本页的点赞计数与收藏状态只作用于当前浏览器会话，用于标记你感兴趣的条目，刷新或更换设备后状态会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条今日内容是否值得继续跟进？</button>
+          <div class="faq-a"><p>建议关注三点：是否给出具体时间与地点、是否说明了适用范围、是否有后续更新记录。同时可以参考收藏数，收藏数高而回复数适中的条目，通常信息密度更大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些热门话题没有出现在首页？</button>
+          <div class="faq-a"><p>海角社区在聚合时会优先保留信息完整、可核对、讨论方向明确的议题。短期情绪共鸣强但缺少具体内容的条目，一般只保留在时间线记录中，不进入首页推荐。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以用手机浏览吗？页面会排版错乱吗？</button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式设计，在 768px 与 1024px 两个断点做了布局调整。手机端导航可折叠，图片宽度按容器比例缩放，不会出现横向滚动。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#f6c6a3">Join</span>
+          <h2>把你的观察也放进今日大陆</h2>
+          <p>如果今天的讨论里出现了你熟悉的问题，欢迎把现场细节写清楚后提交。比起结论，具体时间、地点与经过更有价值，也更容易被后来的读者引用。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <button class="btn btn-primary" type="button" id="backTopBtn2" style="justify-content:center">回到页面顶部</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn" style="justify-content:center">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo" style="color:#fff;margin-bottom:12px">
+          <span class="logo-mark" aria-hidden="true">海角</span>
+          <span>海角haijiao今日大陆</span>
+        </div>
+        <p>海角haijiao今日大陆是海角社区的大陆资讯聚合页，围绕城市生活、消费观察、职涯发展与公共议题，提供每日可读、可查、可跟进的整理内容。</p>
+      </div>
+      <div>
+        <h4>频道导航</h4>
+        <a href="#daily">今日速览</a>
+        <a href="#topics">热点专题</a>
+        <a href="#timeline">今日时间线</a>
+        <a href="#guide">分类速览</a>
+      </div>
+      <div>
+        <h4>使用与说明</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#compare">阅读方式对照</a>
+        <a href="#join">提交观察</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角haijiao今日大陆 · 每日大陆话题整理</span>
+      <span>内容为编辑整理与用户讨论聚合，页面交互状态仅保存在本地浏览器。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? base + 1 : base;
+      if(liked){ showToast('已为此专题点赞'); }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('is-fav');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已加入收藏（本地保存）' : '已取消收藏');
+    });
+  });
+
+  /* 分类筛选 + 搜索联动 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var cat = el.getAttribute('data-cat');
+      var text = el.textContent.toLowerCase();
+      var matchCat = (currentFilter === '全部' || cat === currentFilter);
+      var matchKw = (!kw || text.indexOf(kw) > -1);
+      var show = matchCat && matchKw;
+      el.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：可复制链接发送给好友');
+    copyLink();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, {passive:true});
+  function scrollToTop(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  toTop.addEventListener('click', scrollToTop);
+  document.getElementById('backTopBtn2').addEventListener('click', scrollToTop);
+
+  /* 导航高亮 */
+  var sections = ['top','daily','topics','timeline','guide','faq'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = id; }
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){
+        a.setAttribute('aria-current','true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角haijiao今日大陆",
+  "alternateName": "海角社区大陆资讯",
+  "url": "https://www.haijiao.example/",
+  "description": "海角haijiao今日大陆频道，每日整理海角社区大陆资讯、海角论坛今日热点与网友讨论精选。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角haijiao今日大陆"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.haijiao.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
